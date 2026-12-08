@@ -1,0 +1,60 @@
+{
+  "recipes": [
+    { "_id": 1, "name": "Apple Pie", "description": "Classic pie with tart Granny Smith apples.",
+      "ingredients": [
+        { "name": "granny smith apples", "amount": "5" },
+        { "name": "sugar", "amount": "0.5 cup(s)" },
+        { "name": "butter", "amount": "2 tablespoon(s)" },
+        { "name": "flour", "amount": "2 cup(s)" },
+        { "name": "cinnamon", "amount": "1 teaspoon(s)" } ],
+      "instructions": ["Make and chill the crust.", "Slice apples and toss with sugar and cinnamon.", "Fill crust, dot with butter, bake at 375°F for 50 min."] },
+
+    { "_id": 2, "name": "Katsu Chicken", "description": "Crispy panko-breaded chicken cutlets.",
+      "ingredients": [
+        { "name": "chicken", "amount": "2 lb(s)" },
+        { "name": "panko crumbs", "amount": "5 tablespoon(s)" },
+        { "name": "eggs", "amount": "3" },
+        { "name": "salt", "amount": "1 teaspoon(s)" },
+        { "name": "black pepper", "amount": "1 teaspoon(s)" },
+        { "name": "soy sauce", "amount": "2 tablespoon(s)" } ],
+      "instructions": ["Season chicken with salt and pepper.", "Dip in beaten eggs, then panko.", "Fry until golden; serve with soy sauce."] },
+
+    { "_id": 3, "name": "Chocolate Cake", "description": "Rich, simple chocolate cake.",
+      "ingredients": [
+        { "name": "chocolate", "amount": "3 cup(s)" },
+        { "name": "butter", "amount": "3 tablespoon(s)" },
+        { "name": "sugar", "amount": "1 cup(s)" },
+        { "name": "flour", "amount": "1.5 cup(s)" },
+        { "name": "eggs", "amount": "2" } ],
+      "instructions": ["Melt chocolate and butter.", "Whisk in sugar and eggs, fold in flour.", "Bake at 350°F for 30 min."] },
+
+    { "_id": 4, "name": "Chocolate Chip Cookies", "description": "Chewy cookies loaded with chocolate chips.",
+      "ingredients": [
+        { "name": "butter", "amount": "1 cup(s)" },
+        { "name": "sugar", "amount": "1 cup(s)" },
+        { "name": "chocolate chips", "amount": "2 cup(s)" },
+        { "name": "flour", "amount": "2.25 cup(s)" },
+        { "name": "eggs", "amount": "2" } ],
+      "instructions": ["Cream butter and sugar, beat in eggs.", "Mix in flour, then chocolate chips.", "Bake at 375°F for 10 min."] },
+
+    { "_id": 5, "name": "Chicken Fried Rice", "description": "Quick weeknight fried rice.",
+      "ingredients": [
+        { "name": "rice", "amount": "3 cup(s)" },
+        { "name": "chicken", "amount": "1 lb(s)" },
+        { "name": "eggs", "amount": "2" },
+        { "name": "soy sauce", "amount": "3 tablespoon(s)" },
+        { "name": "green onions", "amount": "3" },
+        { "name": "salt", "amount": "0.5 teaspoon(s)" } ],
+      "instructions": ["Cook diced chicken.", "Scramble eggs in the same pan.", "Add rice, soy sauce, green onions; stir-fry 5 min."] },
+
+    { "_id": 6, "name": "Pancakes", "description": "Fluffy breakfast pancakes.",
+      "ingredients": [
+        { "name": "flour", "amount": "1.5 cup(s)" },
+        { "name": "eggs", "amount": "1" },
+        { "name": "milk", "amount": "1.25 cup(s)" },
+        { "name": "sugar", "amount": "1 tablespoon(s)" },
+        { "name": "butter", "amount": "3 tablespoon(s)" },
+        { "name": "salt", "amount": "0.5 teaspoon(s)" } ],
+      "instructions": ["Whisk dry ingredients.", "Add milk, egg, melted butter.", "Cook on a hot griddle until bubbles form; flip."] }
+  ]
+}

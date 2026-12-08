@@ -1,0 +1,301 @@
+/* Give the application a comfortable width and a quiet background. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fa;
+  color: #17283a;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Give the recipe list a comfortable width. */
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+main > h1 {
+  grid-column: 1 / -1;
+  margin: 0 0 0.25rem;
+  padding-left: 0.9rem;
+  border-left: 6px solid #e08a1e;
+  color: #17365d;
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+section {
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid #d8e1eb;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(23, 40, 58, 0.06), 0 4px 14px rgba(23, 40, 58, 0.06);
+}
+
+h2 {
+  margin: 0 0 1rem;
+  color: #17365d;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* added: small headings and labels */
+h4,
+h5 {
+  margin: 0 0 0.5rem;
+  color: #5b6f86;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+label {
+  color: #17365d;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* added: text inputs */
+input {
+  min-width: 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #c5d2e0;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  color: #17283a;
+  font: inherit;
+}
+
+input:focus {
+  border-color: #1e4d82;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(30, 77, 130, 0.22);
+}
+
+/* added: spacing between the Search block and the Add Ingredient block */
+section > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+section > div + div {
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed #d8e1eb;
+}
+
+section form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+button {
+  font: inherit;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid #1e4d82;
+  border-radius: 0.5rem;
+  background: #1e4d82;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #153b66;
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Keep keyboard focus easy to see on the button. */
+button:focus-visible {
+  outline: 3px solid #e08a1e;
+  outline-offset: 2px;
+}
+
+/* Give each recipe its own row. */
+section > ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+section > ul > li {
+  margin-top: 0.85rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid #dce5ee;
+  border-radius: 0.6rem;
+  background: #f8fafc;
+  overflow-wrap: anywhere;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+section > ul > li:hover {
+  border-color: #b9c7d8;
+  box-shadow: 0 4px 14px rgba(23, 40, 58, 0.08);
+}
+
+/* added: recipe title row with the Save button */
+li h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin: 0 0 0.35rem;
+  color: #17365d;
+  font-size: 1.1rem;
+}
+
+/* added: ingredient block inside a recipe should not look like a second card */
+li section {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+li section > ul > li {
+  margin-top: 0.15rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* added: smaller buttons inside list items (Save, Remove, Edit, Delete) */
+li button {
+  padding: 0.35rem 0.8rem;
+  border-color: #b9c7d8;
+  background: #ffffff;
+  color: #17365d;
+  font-size: 0.85rem;
+}
+
+li button:hover:not(:disabled) {
+  background: #eef3f9;
+}
+
+li h3 button {
+  border-color: #2f7d4f;
+  background: #2f7d4f;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+li h3 button:hover:not(:disabled) {
+  background: #236340;
+}
+
+[role="status"] {
+  color: #17365d;
+  font-weight: 500;
+}
+
+[role="alert"] {
+  color: #9b1c1c;
+  font-weight: 500;
+}
+
+/* Top bar for User ID and Saved Recipes toggle */
+.user-bar {
+  margin-bottom: 0;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid #d8e1eb;
+  border-radius: 0.75rem;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(23, 40, 58, 0.06), 0 4px 14px rgba(23, 40, 58, 0.06);
+}
+
+/* Reserve space at the bottom of the page so content isn't covered by the closed tab */
+.app-main {
+  padding-bottom: 80px;
+}
+
+/* Reserve extra space when the drawer is expanded */
+.app-main--drawer-open {
+  padding-bottom: 360px;
+}
+
+/* Pin the Saved Recipes drawer to the bottom of the viewport on ALL screen sizes */
+.saved-drawer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background-color: #ffffff;
+  border-top: 3px solid #e08a1e;
+  box-shadow: 0 -6px 24px rgba(23, 40, 58, 0.14);
+  z-index: 1000;
+}
+
+.saved-drawer__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  color: #17365d;
+}
+
+.saved-drawer__content {
+  max-width: 54rem;
+  max-height: 280px;
+  margin: 0 auto;
+  overflow-y: auto;
+  padding: 0.75rem 1.5rem 1.25rem;
+  border-top: 1px solid #e0e6ed;
+}
+
+.saved-recipe-item {
+  margin-bottom: 0.75rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #dce5ee;
+  border-radius: 0.6rem;
+  background: #f8fafc;
+}
+
+/* Reduce spacing and heading size on a narrow screen. */
+@media (max-width: 700px) {
+  main {
+    gap: 1rem;
+    padding: 1.5rem 1rem 3rem;
+  }
+
+  main > h1 {
+    font-size: 1.7rem;
+  }
+
+  section {
+    padding: 1.25rem;
+  }
+}

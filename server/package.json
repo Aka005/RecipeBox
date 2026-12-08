@@ -1,0 +1,25 @@
+{
+  "name": "hcdd411-recipebox-final-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.mjs",
+    "check": "nodemon check-connection.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "description": "RecipeBox: Final project for Group 10 in HCDD411.",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

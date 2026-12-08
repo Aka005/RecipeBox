@@ -1,0 +1,22 @@
+{
+  "name": "hcdd411-recipebox",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174 --strictPort",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "vite": "7.3.6"
+  },
+  "description": "The existing commerce Express server reads and writes MongoDB. Start that server using the instructions in its project, then leave it running. It must listen on `127.0.0.1:3000`. The supplied JSON files are starting data for MongoDB; this React client does not read them.",
+  "main": "vite.config.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
